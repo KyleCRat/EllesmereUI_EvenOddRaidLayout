@@ -14,6 +14,7 @@ If the highest displayed group is odd, it goes last. For example, with
 - Groups 1-7 populated: `1, 3, 5, 2, 4, 6, 7`.
 
 Enable the companion and turn **Merge Groups** off in EUI's raid-frame options.
+Leave **Custom Group Order** off so the companion starts from EUI's numeric order.
 Use EUI's existing **Unit Growth**, **Group Growth**, spacing, visible-group,
 and raid-size settings. The companion has no separate settings or saved data.
 
@@ -37,7 +38,7 @@ Party frames and merged raid layouts retain EUI's normal behavior.
 Layout changes wait until combat ends. Actual raid subgroup assignments are
 unchanged. To restore numeric display order, disable the companion and reload.
 
-Targets Retail 12.1.5 and the installed EllesmereUI Raid Frames 9.2.2. It uses
-EUI's internal layout hooks, so future EUI updates may require adjustments.
+This release targets WoW Retail 12.1.7 and uses layout hooks present in
+EllesmereUI Raid Frames 10.0.5. Future EUI updates may require adjustments.
 The Lua passes a 5.1 syntax check. In-game validation is still needed for both
 example layouts, previews, roster changes, click casting, and combat transitions.

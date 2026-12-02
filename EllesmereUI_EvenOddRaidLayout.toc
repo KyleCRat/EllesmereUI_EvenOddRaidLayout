@@ -2,7 +2,7 @@
 ## Title: EllesmereUI Even/Odd Raid Layout
 ## Notes: Displays odd raid groups together, followed by even groups, with a final unpaired group last.
 ## Author: Yvairel
-## Version: 12.1.5-2
+## Version: 12.1.7-3
 ## Dependencies: EllesmereUIRaidFrames
 
 EllesmereUI_EvenOddRaidLayout.lua
